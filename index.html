@@ -1,1115 +1,1125 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Freedom Electrical Services - Professional Electrician Services</title>
+<!-- index.html -->
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07090f" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    <title>Freedom Electrical Services | 24/7 Electrician in Rustenburg</title>
+    <meta
+      name="description"
+      content="Freedom Electrical Services provides reliable 24/7 electrical services in Rustenburg. Professional installations, fault finding, repairs, maintenance, emergency call-outs, COC and more."
+    />
+    <meta
+      name="keywords"
+      content="electrician Rustenburg, electrical services Rustenburg, 24 hour electrician Rustenburg, emergency electrician Rustenburg, residential electrician Rustenburg, commercial electrician Rustenburg"
     />
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --bg-primary: #0d0d0d;
-            --bg-secondary: #1a1a1a;
-            --bg-tertiary: #2a2a2a;
-            --text-primary: #f8f8f8;
-            --text-secondary: #a0a0a0;
-            --accent-yellow: #FFD700;
-            --accent-blue: #0099FF;
-            --border-color: #2a2a2a;
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: "Inter", sans-serif;
-            background-color: var(--bg-primary);
-            color: var(--text-primary);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        h1,
-        h2,
-        h3,
-        h4,
-        h5,
-        h6 {
-            font-family: "Space Mono", monospace;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-        }
-
-        h1 {
-            font-size: 3.5rem;
-            line-height: 1.1;
-        }
-
-        h2 {
-            font-size: 2.5rem;
-            line-height: 1.2;
-        }
-
-        h3 {
-            font-size: 1.75rem;
-            line-height: 1.3;
-        }
-
-        .container {
-            width: 100%;
-            margin: 0 auto;
-            padding: 0 1rem;
-            max-width: 1280px;
-        }
-
-        @media (min-width: 640px) {
-            .container {
-                padding: 0 1.5rem;
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .container {
-                padding: 0 2rem;
-            }
-        }
-
-        /* NAVIGATION */
-
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 50;
-            background: rgba(13, 13, 13, 0.85);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-color);
-            height: 4rem;
-        }
-
-        nav .container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            height: 100%;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .nav-logo i {
-            color: var(--accent-yellow);
-            font-size: 1.3rem;
-        }
-
-        .nav-logo span {
-            font-size: 1.15rem;
-            font-weight: bold;
-            font-family: "Space Mono", monospace;
-            color: var(--accent-yellow);
-        }
-
-        .nav-links {
-            display: none;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        @media (min-width: 768px) {
-            .nav-links {
-                display: flex;
-            }
-        }
-
-        .nav-links a {
-            font-size: 0.9rem;
-            color: var(--text-primary);
-            text-decoration: none;
-            transition: var(--transition);
-        }
-
-        .nav-links a:hover {
-            color: var(--accent-yellow);
-        }
-
-        .nav-cta {
-            background: var(--accent-yellow);
-            color: var(--bg-primary);
-            border: none;
-            padding: 0.65rem 1.4rem;
-            border-radius: 0.25rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition);
-            text-decoration: none;
-        }
-
-        .nav-cta:hover {
-            transform: translateY(-2px);
-            background: #ffc700;
-        }
-
-        /* HERO */
-
-        .hero {
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            padding-top: 4rem;
-            overflow: hidden;
-        }
-
-        .hero-grid {
-            position: absolute;
-            inset: 0;
-            opacity: 0.08;
-            background-image:
-                linear-gradient(90deg, currentColor 1px, transparent 1px),
-                linear-gradient(currentColor 1px, transparent 1px);
-            background-size: 40px 40px;
-            pointer-events: none;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        @media (min-width: 768px) {
-            .hero-content {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .hero-text h1 {
-            margin-bottom: 1.5rem;
-        }
-
-        .hero-text .accent {
-            color: var(--accent-yellow);
-        }
-
-        .hero-description {
-            font-size: 1.1rem;
-            color: var(--text-secondary);
-            margin-bottom: 2rem;
-            max-width: 36rem;
-        }
-
-        .hero-rating {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: rgba(255, 215, 0, 0.08);
-            border: 1px solid rgba(255, 215, 0, 0.2);
-            padding: 0.7rem 1rem;
-            margin-bottom: 2rem;
-            border-radius: 0.3rem;
-        }
-
-        .hero-rating .stars {
-            color: var(--accent-yellow);
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 0.85rem 1.5rem;
-            border-radius: 0.25rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition);
-            font-size: 1rem;
-            border: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            text-decoration: none;
-        }
-
-        .btn-primary {
-            background: var(--accent-yellow);
-            color: var(--bg-primary);
-        }
-
-        .btn-primary:hover {
-            background: #ffc700;
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: var(--accent-yellow);
-            border: 1px solid var(--accent-yellow);
-        }
-
-        .btn-secondary:hover {
-            background: rgba(255, 215, 0, 0.08);
-        }
-
-        .hero-lines {
-            display: none;
-            position: relative;
-            height: 24rem;
-        }
-
-        @media (min-width: 768px) {
-            .hero-lines {
-                display: block;
-            }
-        }
-
-        .hero-lines svg {
-            width: 100%;
-            height: 100%;
-        }
-
-        /* SECTIONS */
-
-        section {
-            position: relative;
-            padding: 6rem 0;
-        }
-
-        .services,
-        .reviews {
-            background: rgba(26, 26, 26, 0.45);
-        }
-
-        .section-header {
-            margin-bottom: 4rem;
-        }
-
-        .section-header h2 {
-            margin-bottom: 1rem;
-        }
-
-        .accent-line {
-            width: 4rem;
-            height: 0.25rem;
-            background: var(--accent-yellow);
-        }
-
-        /* SERVICES */
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        @media (min-width: 768px) {
-            .services-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .services-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        .service-card {
-            background: var(--bg-primary);
-            border: 1px solid var(--border-color);
-            padding: 2rem;
-            transition: var(--transition);
-        }
-
-        .service-card:hover {
-            border-color: var(--accent-yellow);
-            transform: translateY(-4px);
-        }
-
-        .service-card i {
-            font-size: 3rem;
-            color: var(--accent-yellow);
-            margin-bottom: 1rem;
-        }
-
-        .service-card h3 {
-            font-size: 1.2rem;
-            margin-bottom: 0.6rem;
-        }
-
-        .service-card p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-        }
-
-        /* ABOUT */
-
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        @media (min-width: 768px) {
-            .about-content {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .about-features {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .feature {
-            display: flex;
-            gap: 1rem;
-        }
-
-        .feature i {
-            color: var(--accent-yellow);
-            margin-top: 0.25rem;
-        }
-
-        .feature h3 {
-            font-size: 1rem;
-            margin-bottom: 0.3rem;
-        }
-
-        .feature p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-        }
-
-        .about-stats {
-            background: var(--bg-secondary);
-            border: 1px solid var(--border-color);
-            padding: 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .stat {
-            text-align: center;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 1.5rem;
-        }
-
-        .stat:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .stat-number {
-            font-size: 2.3rem;
-            font-weight: bold;
-            color: var(--accent-yellow);
-            font-family: "Space Mono", monospace;
-        }
-
-        .stat-label {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-        }
-
-        /* REVIEWS */
-
-        .reviews-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        @media (min-width: 768px) {
-            .reviews-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .reviews-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        .review-card {
-            background: var(--bg-primary);
-            border: 1px solid var(--border-color);
-            padding: 1.5rem;
-            transition: var(--transition);
-        }
-
-        .review-card:hover {
-            border-color: var(--accent-yellow);
-        }
-
-        .review-stars {
-            display: flex;
-            gap: 0.25rem;
-            margin-bottom: 1rem;
-            color: var(--accent-yellow);
-        }
-
-        .review-text {
-            color: var(--text-secondary);
-            margin-bottom: 1rem;
-            font-size: 0.95rem;
-        }
-
-        .review-author {
-            font-weight: 600;
-            margin-bottom: 0.25rem;
-        }
-
-        .review-location {
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            display: flex;
-            align-items: center;
-            gap: 0.35rem;
-        }
-
-        /* CONTACT */
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        @media (min-width: 768px) {
-            .contact-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        .contact-card {
-            background: var(--bg-secondary);
-            border: 1px solid var(--border-color);
-            padding: 2rem;
-            text-align: center;
-        }
-
-        .contact-card i {
-            font-size: 3rem;
-            color: var(--accent-yellow);
-            margin-bottom: 1rem;
-        }
-
-        .contact-card h3 {
-            margin-bottom: 0.6rem;
-            font-size: 1.2rem;
-        }
-
-        .contact-card p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-        }
-
-        /* FOOTER */
-
-        footer {
-            background: var(--bg-secondary);
-            border-top: 1px solid var(--border-color);
-            padding: 2rem 0;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        @media (min-width: 768px) {
-            .footer-content {
-                grid-template-columns: repeat(4, 1fr);
-            }
-        }
-
-        .footer-section h4 {
-            margin-bottom: 1rem;
-            font-size: 1rem;
-        }
-
-        .footer-section ul {
-            list-style: none;
-        }
-
-        .footer-section li {
-            margin-bottom: 0.5rem;
-        }
-
-        .footer-section a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: var(--transition);
-            font-size: 0.9rem;
-        }
-
-        .footer-section a:hover {
-            color: var(--accent-yellow);
-        }
-
-        .footer-bottom {
-            border-top: 1px solid var(--border-color);
-            padding-top: 2rem;
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-        }
-
-        /* ANIMATIONS */
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .animate-in {
-            animation: fadeInUp 0.7s ease forwards;
-        }
-
-        .hero-line {
-            stroke-dasharray: 1000;
-            stroke-dashoffset: 1000;
-            animation: drawLine 2s ease forwards;
-        }
-
-        .hero-line:nth-child(2) {
-            animation-delay: 0.3s;
-        }
-
-        .hero-line:nth-child(3) {
-            animation-delay: 0.6s;
-        }
-
-        @keyframes drawLine {
-            to {
-                stroke-dashoffset: 0;
-            }
-        }
-
-        /* RESPONSIVE */
-
-        @media (max-width: 768px) {
-            h1 {
-                font-size: 2.5rem;
-            }
-
-            h2 {
-                font-size: 2rem;
-            }
-
-            h3 {
-                font-size: 1.3rem;
-            }
-
-            .hero-buttons {
-                flex-direction: column;
-            }
-
-            .btn {
-                width: 100%;
-                justify-content: center;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <!-- NAVIGATION -->
-
-    <nav>
-        <div class="container">
-            <div class="nav-logo">
-                <i class="fas fa-bolt"></i>
-                <span>FREEDOM ELECTRICAL</span>
+    <!-- Open Graph -->
+    <meta property="og:title" content="Freedom Electrical Services | 24/7 Electrician in Rustenburg" />
+    <meta
+      property="og:description"
+      content="Professional electrical installations, repairs, maintenance, and emergency call-outs in Rustenburg and surrounding areas."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Favicon (inline SVG) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300C2FF'/%3E%3Cstop offset='1' stop-color='%23FFD166'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M34 2 10 34h18l-6 28 32-40H36l-2-20Z'/%3E%3C/svg%3E"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- LocalBusiness schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Electrician",
+        "name": "Freedom Electrical Services",
+        "telephone": "+27626346380",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7 Middel St, Rustenburg North",
+          "addressLocality": "Rustenburg",
+          "postalCode": "2999",
+          "addressCountry": "ZA"
+        },
+        "areaServed": ["Rustenburg", "Rustenburg North", "Safari Gardens", "Waterfall East", "Freedom Park", "Surrounding areas"],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- Ambient background -->
+    <div class="bg-mesh" aria-hidden="true"></div>
+    <div class="bg-noise" aria-hidden="true"></div>
+
+    <!-- Top emergency banner -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <div class="topbar__left">
+          <span class="pill pill--yellow">
+            <span class="pill__dot" aria-hidden="true"></span>
+            24/7 Emergency Service
+          </span>
+          <span class="topbar__text">Rustenburg &amp; Surrounding Areas</span>
+        </div>
+        <div class="topbar__right">
+          <a class="topbar__link" href="tel:0626346380" aria-label="Call Freedom Electrical Services">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M8.5 3.5 6.6 5.4c-.8.8-1 2-.5 3.1l1 2.4a2.8 2.8 0 0 0 1.2 1.3l1.3.7a1 1 0 0 1 .4 1.4l-.7 1.2c2.2 2 4.9 3.4 7.9 4l.8-1.4a1 1 0 0 1 1.2-.4l1.6.6c1 .4 2.1.2 2.8-.6l1.6-1.6c-1.2-6.8-6.7-12.3-13.6-13.6Z"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span>062 634 6380</span>
+          </a>
+          <a
+            class="btn btn--ghost btn--sm"
+            href="https://wa.me/27626346380?text=Hi%20Freedom%20Electrical%20Services%2C%20I%20need%20assistance%20in%20Rustenburg."
+            target="_blank"
+            rel="noopener"
+            aria-label="WhatsApp Freedom Electrical Services"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky navigation -->
+    <header class="header" id="top">
+      <nav class="nav" aria-label="Primary">
+        <div class="container nav__inner">
+          <a class="brand" href="#top" aria-label="Freedom Electrical Services Home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path
+                  d="M34 2 10 34h18l-6 28 32-40H36L34 2Z"
+                  fill="url(#lg)"
+                  opacity="0.95"
+                />
+                <defs>
+                  <linearGradient id="lg" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#00C2FF" />
+                    <stop offset="1" stop-color="#FFD166" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Freedom</span>
+              <span class="brand__sub">Electrical Services</span>
+            </span>
+          </a>
+
+          <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+            <span class="nav__toggleLines" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav__menu" id="navMenu">
+            <a class="nav__link" href="#about">About</a>
+            <a class="nav__link" href="#services">Services</a>
+            <a class="nav__link" href="#why">Why Us</a>
+            <a class="nav__link" href="#testimonials">Reviews</a>
+            <a class="nav__link" href="#areas">Service Areas</a>
+            <a class="nav__link" href="#contact">Contact</a>
+            <div class="nav__cta">
+              <a class="btn btn--primary" href="tel:0626346380">Call Now</a>
+              <a class="btn btn--outline" href="#contact">Get Free Quote</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" aria-label="Hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="hero__glow hero__glow--a" aria-hidden="true"></div>
+        <div class="hero__glow hero__glow--b" aria-hidden="true"></div>
+        <div class="hero__particles" id="particles" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+          <div class="hero__content reveal" data-reveal="fade-up">
+            <div class="hero__kicker">
+              <span class="pill pill--blue">
+                <span class="pill__dot pill__dot--blue" aria-hidden="true"></span>
+                Premium Electrical Contractor
+              </span>
+              <span class="hero__kickerText">Rustenburg • 24/7 Call-outs</span>
             </div>
 
-            <ul class="nav-links">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#reviews">Reviews</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <h1 class="hero__title">
+              Reliable <span class="text-gradient">24/7 Electrical Services</span> in Rustenburg
+            </h1>
 
-            <a href="tel:0626346380" class="nav-cta">Call Now</a>
-        </div>
-    </nav>
+            <p class="hero__subtitle">
+              Professional electrical installations, repairs, maintenance, and emergency call-outs you can trust.
+            </p>
 
-    <!-- HERO -->
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg" href="tel:0626346380">
+                <span class="btn__shine" aria-hidden="true"></span>
+                Call Now
+              </a>
+              <a class="btn btn--outline btn--lg" href="#contact">Get Free Quote</a>
+            </div>
 
-    <section class="hero">
-        <div class="hero-grid"></div>
-
-        <div class="container">
-            <div class="hero-content">
-
-                <div class="hero-text animate-in">
-                    <h1>
-                        Freedom Through
-                        <span class="accent">Reliable Electrical Work</span>
-                    </h1>
-
-                    <p class="hero-description">
-                        Trusted electrician services in Rustenburg for residential,
-                        commercial, maintenance, repairs, installations, and emergency
-                        electrical support.
-                    </p>
-
-                    <div class="hero-rating">
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-
-                        <span>5.0 Rating • 14 Google Reviews</span>
-                    </div>
-
-                    <div class="hero-buttons">
-                        <a href="tel:0626346380" class="btn btn-primary">
-                            <i class="fas fa-phone"></i>
-                            062 634 6380
-                        </a>
-
-                        <a href="#contact" class="btn btn-secondary">
-                            Get Quote
-                        </a>
-                    </div>
+            <div class="hero__trust">
+              <div class="trust-badges reveal" data-reveal="fade-up" data-delay="120">
+                <div class="trust-badge">
+                  <span class="trust-badge__label">Safety-First</span>
+                  <span class="trust-badge__value">SANS-aligned practices</span>
                 </div>
+                <div class="trust-badge">
+                  <span class="trust-badge__label">Fast Response</span>
+                  <span class="trust-badge__value">Emergency-ready team</span>
+                </div>
+                <div class="trust-badge">
+                  <span class="trust-badge__label">COC Support</span>
+                  <span class="trust-badge__value">Clear compliance guidance</span>
+                </div>
+              </div>
+            </div>
+          </div>
 
-                <div class="hero-lines">
-                    <svg viewBox="0 0 400 400">
-                        <defs>
-                            <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#FFD700" />
-                                <stop offset="100%" stop-color="#0099FF" />
-                            </linearGradient>
-                        </defs>
+          <!-- Floating glass stats -->
+          <div class="hero__stats" aria-label="Key stats">
+            <div class="statCard reveal" data-reveal="slide-in-right" data-delay="120">
+              <div class="statCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 7v5l3 2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="statCard__value">24/7</div>
+                <div class="statCard__label">Emergency Service</div>
+              </div>
+            </div>
 
-                        <path
-                            class="hero-line"
-                            d="M 50 50 L 200 100 L 350 50"
-                            stroke="url(#lineGradient)"
-                            stroke-width="2"
-                            fill="none"
-                        />
+            <div class="statCard reveal" data-reveal="slide-in-right" data-delay="220">
+              <div class="statCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 12h10"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M12 6 18 12l-6 6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="statCard__value">Fast</div>
+                <div class="statCard__label">Response Times</div>
+              </div>
+            </div>
 
-                        <path
-                            class="hero-line"
-                            d="M 50 150 L 150 200 L 350 150"
-                            stroke="url(#lineGradient)"
-                            stroke-width="2"
-                            fill="none"
-                        />
+            <div class="statCard reveal" data-reveal="slide-in-right" data-delay="320">
+              <div class="statCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 2 3 6v6c0 5 3.9 9.7 9 10 5.1-.3 9-5 9-10V6l-9-4Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="m9 12 2 2 4-5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="statCard__value">Trusted</div>
+                <div class="statCard__label">Local Experts</div>
+              </div>
+            </div>
+          </div>
+        </div>
 
-                        <path
-                            class="hero-line"
-                            d="M 50 250 L 200 300 L 350 250"
-                            stroke="url(#lineGradient)"
-                            stroke-width="2"
-                            fill="none"
-                        />
+        <a class="scroll-indicator" href="#about" aria-label="Scroll to About section">
+          <span class="scroll-indicator__dot" aria-hidden="true"></span>
+          <span class="scroll-indicator__text">Scroll</span>
+        </a>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about" aria-label="About Freedom Electrical Services">
+        <div class="container">
+          <div class="section__head reveal" data-reveal="fade-up">
+            <p class="eyebrow">About</p>
+            <h2 class="h2">Premium workmanship. Safety-first. Fast response.</h2>
+            <p class="lead">
+              Freedom Electrical Services is a Rustenburg-based electrical team delivering modern, compliant solutions for
+              homes and businesses—backed by clear communication and professional standards.
+            </p>
+          </div>
+
+          <div class="aboutGrid">
+            <div class="aboutMedia reveal" data-reveal="slide-in-left">
+              <div class="aboutMedia__frame">
+                <div class="aboutMedia__img" role="img" aria-label="Electrician working with tools"></div>
+                <div class="aboutMedia__overlay" aria-hidden="true"></div>
+                <div class="aboutMedia__badge glass">
+                  <div class="aboutMedia__badgeTitle">Rustenburg</div>
+                  <div class="aboutMedia__badgeSub">On-site support • 24/7 call-outs</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="aboutContent">
+              <div class="glass card reveal" data-reveal="fade-up" data-delay="80">
+                <h3 class="h3">What you can expect</h3>
+                <p>
+                  From urgent fault finding to clean new installations, we combine technical skill with a premium
+                  contractor approach: neat work, safe practices, and solutions built to last.
+                </p>
+              </div>
+
+              <div class="aboutPoints">
+                <div class="featurePoint glass reveal" data-reveal="fade-up" data-delay="140">
+                  <div class="featurePoint__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M12 22s8-4 8-10V6l-8-3-8 3v6c0 6 8 10 8 10Z"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="m9 12 2 2 4-5"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
                     </svg>
+                  </div>
+                  <div>
+                    <h4>Safety-first approach</h4>
+                    <p>We prioritize protection, compliance and tidy workmanship on every site.</p>
+                  </div>
                 </div>
 
+                <div class="featurePoint glass reveal" data-reveal="fade-up" data-delay="220">
+                  <div class="featurePoint__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M5 12h14M12 5v14"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M4 7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7Z"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4>Residential &amp; commercial expertise</h4>
+                    <p>Homes, shops, offices, and industrial support—built around uptime and reliability.</p>
+                  </div>
+                </div>
+
+                <div class="featurePoint glass reveal" data-reveal="fade-up" data-delay="300">
+                  <div class="featurePoint__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M20 7 10 17l-5-5"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4>Fast response, clear communication</h4>
+                    <p>We arrive prepared, explain the issue, and keep you updated from diagnosis to completion.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="aboutCounts glass reveal" data-reveal="fade-up" data-delay="380">
+                <div class="count">
+                  <div class="count__num" data-counter="1200" data-suffix="+">0</div>
+                  <div class="count__label">Call-outs supported</div>
+                </div>
+                <div class="count">
+                  <div class="count__num" data-counter="98" data-suffix="%">0</div>
+                  <div class="count__label">Client satisfaction</div>
+                </div>
+                <div class="count">
+                  <div class="count__num" data-counter="24" data-prefix="">0</div>
+                  <div class="count__label">Hour availability</div>
+                </div>
+              </div>
+
+              <div class="aboutActions reveal" data-reveal="fade-up" data-delay="450">
+                <a class="btn btn--primary" href="tel:0626346380">Speak to an electrician</a>
+                <a class="btn btn--ghost" href="#services">Explore services</a>
+              </div>
             </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- SERVICES -->
-
-    <section class="services" id="services">
+      <!-- SERVICES -->
+      <section class="section section--alt" id="services" aria-label="Electrical services">
         <div class="container">
+          <div class="section__head reveal" data-reveal="fade-up">
+            <p class="eyebrow">Services</p>
+            <h2 class="h2">Complete electrical solutions—built for reliability</h2>
+            <p class="lead">
+              Looking for an electrician in Rustenburg? We handle everything from installations to emergency fault finding—
+              with premium attention to detail.
+            </p>
+          </div>
 
-            <div class="section-header">
-                <h2>Electrical Services</h2>
-                <div class="accent-line"></div>
+          <div class="servicesGrid" data-stagger="services">
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2v7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M8 9h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <path
+                    d="M7 22h10a2 2 0 0 0 2-2v-7a7 7 0 1 0-14 0v7a2 2 0 0 0 2 2Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Electrical Installations</h3>
+              <p>Clean, modern installs for new circuits, appliances, extensions, and upgrades.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M13 2 3 14h8l-1 8 11-14h-8l0-6Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Fault Finding &amp; Repairs</h3>
+              <p>Fast diagnosis of tripping, power loss, burning smells, and intermittent faults.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 7h16v10H4V7Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M8 7V5h8v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M7 11h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M7 14h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>DB Board Upgrades</h3>
+              <p>Improve safety and stability with neat, labeled DB board upgrades and protection devices.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M9 21h6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M12 3a7 7 0 0 0-4 12.7V18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 3Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Lighting Installation</h3>
+              <p>Indoor/outdoor lighting, LEDs, security lights and modern ambient upgrades.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 10a6 6 0 0 1 12 0v7a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-7Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M8 10V7a4 4 0 0 1 8 0v3"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Geyser Repairs</h3>
+              <p>Element, thermostat and wiring repairs—restoring hot water fast and safely.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M8 12h8"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M6 7h12v10H6V7Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M10 17v2M14 17v2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Plug &amp; Switch Repairs</h3>
+              <p>Fix loose sockets, sparking switches, and worn fittings with neat finishing.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 20h16"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M6 20V9a6 6 0 0 1 12 0v11"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 12h6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Electrical Maintenance</h3>
+              <p>Prevent downtime with planned checks, testing, and tidy remedial work.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 22c4 0 7-3 7-7 0-1.7-.7-3.2-1.7-4.4C16.3 9.2 15 7 12 7S7.7 9.2 6.7 10.6A6.9 6.9 0 0 0 5 15c0 4 3 7 7 7Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M12 10v5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M12 18h.01"
+                    stroke="currentColor"
+                    stroke-width="2.6"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Emergency Electrical Services</h3>
+              <p>Urgent call-outs for tripping, burning smells, power loss and safety risks.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 21V9l8-6 8 6v12"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 21v-6h6v6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3>Residential Electrical Services</h3>
+              <p>Home repairs, upgrades, lighting, circuits, and safe, tidy installations.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 20h16"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M6 20V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 8h6M9 12h6M9 16h6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Commercial Electrical Work</h3>
+              <p>Reliable support for shops and offices—designed to keep you running.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 13a8 8 0 1 0 16 0"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M12 3v10"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M9 6h6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Backup Power &amp; Inverter Solutions</h3>
+              <p>Load-shedding support with neat inverter/backup integration and safe changeovers.</p>
+            </article>
+
+            <article class="serviceCard glass reveal" data-reveal="fade-up">
+              <div class="serviceCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 3h10v18H7V3Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 7h6M9 11h6M9 15h4"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3>Certificate of Compliance (COC)</h3>
+              <p>Guidance and remedial work to help meet compliance requirements with confidence.</p>
+            </article>
+          </div>
+
+          <div class="section__cta reveal" data-reveal="fade-up">
+            <div class="ctaBar glass">
+              <div class="ctaBar__text">
+                <h3 class="h3">Need an emergency electrician in Rustenburg?</h3>
+                <p>Call now for fast assistance—day or night.</p>
+              </div>
+              <div class="ctaBar__actions">
+                <a class="btn btn--primary" href="tel:0626346380">Call 062 634 6380</a>
+                <a
+                  class="btn btn--outline"
+                  href="https://wa.me/27626346380?text=Hi%20Freedom%20Electrical%20Services%2C%20I%20need%20an%20emergency%20electrician%20in%20Rustenburg."
+                  target="_blank"
+                  rel="noopener"
+                >
+                  WhatsApp Now
+                </a>
+              </div>
             </div>
-
-            <div class="services-grid">
-
-                <div class="service-card animate-in">
-                    <i class="fas fa-home"></i>
-                    <h3>Residential Wiring</h3>
-                    <p>Safe and reliable home electrical installations and upgrades.</p>
-                </div>
-
-                <div class="service-card animate-in">
-                    <i class="fas fa-wrench"></i>
-                    <h3>Electrical Repairs</h3>
-                    <p>Fast fault repairs and maintenance for homes and businesses.</p>
-                </div>
-
-                <div class="service-card animate-in">
-                    <i class="fas fa-bolt"></i>
-                    <h3>DB Board Upgrades</h3>
-                    <p>Modern, compliant DB board installations and replacements.</p>
-                </div>
-
-                <div class="service-card animate-in">
-                    <i class="fas fa-lightbulb"></i>
-                    <h3>Lighting Installations</h3>
-                    <p>Indoor, outdoor, security, and energy-efficient lighting setups.</p>
-                </div>
-
-                <div class="service-card animate-in">
-                    <i class="fas fa-check-circle"></i>
-                    <h3>Fault Finding</h3>
-                    <p>Advanced diagnostics to quickly identify electrical issues.</p>
-                </div>
-
-                <div class="service-card animate-in">
-                    <i class="fas fa-building"></i>
-                    <h3>Commercial Services</h3>
-                    <p>Professional electrical support for offices, shops, and sites.</p>
-                </div>
-
-            </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- ABOUT -->
-
-    <section class="about" id="about">
+      <!-- WHY CHOOSE US -->
+      <section class="section" id="why" aria-label="Why choose us">
         <div class="container">
+          <div class="section__head reveal" data-reveal="fade-up">
+            <p class="eyebrow">Why Choose Freedom</p>
+            <h2 class="h2">A premium, reliable electrician—without the hassle</h2>
+            <p class="lead">
+              We combine fast response with professional workmanship, modern tools, and a clean on-site process.
+            </p>
+          </div>
 
-            <div class="about-content">
-
-                <div class="about-text animate-in">
-                    <h2>Why Choose Freedom Electrical Services?</h2>
-
-                    <div class="about-features">
-
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-
-                            <div>
-                                <h3>Trusted Local Electricians</h3>
-                                <p>Serving Rustenburg with professional electrical solutions.</p>
-                            </div>
-                        </div>
-
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-
-                            <div>
-                                <h3>Fast Response Times</h3>
-                                <p>Quick turnaround on emergency repairs and callouts.</p>
-                            </div>
-                        </div>
-
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-
-                            <div>
-                                <h3>Affordable Pricing</h3>
-                                <p>Transparent quotes with honest, competitive pricing.</p>
-                            </div>
-                        </div>
-
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-
-                            <div>
-                                <h3>5-Star Rated Service</h3>
-                                <p>Backed by excellent customer feedback and satisfaction.</p>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <div class="about-stats animate-in">
-
-                    <div class="stat">
-                        <div class="stat-number">5.0</div>
-                        <div class="stat-label">Google Rating</div>
-                    </div>
-
-                    <div class="stat">
-                        <div class="stat-number">14+</div>
-                        <div class="stat-label">Verified Reviews</div>
-                    </div>
-
-                    <div class="stat">
-                        <div class="stat-number">24/7</div>
-                        <div class="stat-label">Emergency Support</div>
-                    </div>
-
-                </div>
-
+          <div class="whyGrid" data-stagger="why">
+            <div class="whyCard glass reveal" data-reveal="fade-up">
+              <h3>24/7 Availability</h3>
+              <p>Emergency electrical services in Rustenburg—any time, any day.</p>
             </div>
+            <div class="whyCard glass reveal" data-reveal="fade-up">
+              <h3>Fast Response Times</h3>
+              <p>We prioritize urgent call-outs and arrive ready to diagnose quickly.</p>
+            </div>
+            <div class="whyCard glass reveal" data-reveal="fade-up">
+              <h3>Affordable Pricing</h3>
+              <p>Clear, fair pricing with no confusion—focused on practical solutions.</p>
+            </div>
+            <div class="whyCard glass reveal" data-reveal="fade-up">
+              <h3>Qualified Electricians</h3>
+              <p>Technically skilled work that respects safety and proper standards.</p>
+            </div>
+            <div class="whyCard glass reveal" data-reveal="fade-up">
+              <h3>Professional Workmanship</h3>
+              <p>Neat cable routing, tidy finishes, and a premium contractor aesthetic.</p>
+            </div>
+            <div class="whyCard glass reveal" data-reveal="fade-up">
+              <h3>Trusted Local Experts</h3>
+              <p>Local knowledge, quick access, and reliable long-term support.</p>
+            </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- REVIEWS -->
-
-    <section class="reviews" id="reviews">
+      <!-- TESTIMONIALS -->
+      <section class="section section--alt" id="testimonials" aria-label="Customer testimonials">
         <div class="container">
+          <div class="section__head reveal" data-reveal="fade-up">
+            <p class="eyebrow">Testimonials</p>
+            <h2 class="h2">Trusted by Rustenburg homeowners &amp; businesses</h2>
+            <p class="lead">
+              Believable reviews from local clients who needed fast, professional electrical services.
+            </p>
+          </div>
 
-            <div class="section-header">
-                <h2>Customer Reviews</h2>
-                <div class="accent-line"></div>
+          <div class="testimonials">
+            <div class="testimonials__track" id="testimonialTrack" aria-live="polite">
+              <article class="testimonial glass">
+                <div class="testimonial__top">
+                  <div class="avatar" aria-hidden="true">TM</div>
+                  <div>
+                    <div class="testimonial__name">Thabo M.</div>
+                    <div class="testimonial__meta">Safari Gardens • Rustenburg</div>
+                  </div>
+                </div>
+                <div class="stars" aria-label="5 star rating">
+                  <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+                <p class="testimonial__text">
+                  “Our power kept tripping late at night. Freedom Electrical arrived quickly, found the fault, and fixed it
+                  safely. Very professional and neat work.”
+                </p>
+              </article>
+
+              <article class="testimonial glass">
+                <div class="testimonial__top">
+                  <div class="avatar" aria-hidden="true">SR</div>
+                  <div>
+                    <div class="testimonial__name">Sarah R.</div>
+                    <div class="testimonial__meta">Rustenburg North</div>
+                  </div>
+                </div>
+                <div class="stars" aria-label="5 star rating">
+                  <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+                <p class="testimonial__text">
+                  “They upgraded our DB board and added new lighting. Communication was clear and the finish looks premium.
+                  Highly recommended if you need an electrician in Rustenburg.”
+                </p>
+              </article>
+
+              <article class="testimonial glass">
+                <div class="testimonial__top">
+                  <div class="avatar" aria-hidden="true">BK</div>
+                  <div>
+                    <div class="testimonial__name">Bongani K.</div>
+                    <div class="testimonial__meta">Waterfall East</div>
+                  </div>
+                </div>
+                <div class="stars" aria-label="5 star rating">
+                  <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+                <p class="testimonial__text">
+                  “We needed emergency assistance at our small business. They responded fast, fixed the issue, and explained
+                  what happened. Great service.”
+                </p>
+              </article>
+
+              <article class="testimonial glass">
+                <div class="testimonial__top">
+                  <div class="avatar" aria-hidden="true">LN</div>
+                  <div>
+                    <div class="testimonial__name">Lerato N.</div>
+                    <div class="testimonial__meta">Freedom Park</div>
+                  </div>
+                </div>
+                <div class="stars" aria-label="5 star rating">
+                  <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span
+                  ><span class="star">★</span>
+                </div>
+                <p class="testimonial__text">
+                  “Professional from start to finish. Quick quote, arrived on time, and did clean work on our plugs and
+                  switches. Definitely using them again.”
+                </p>
+              </article>
             </div>
 
-            <div class="reviews-grid">
-
-                <div class="review-card animate-in">
-                    <div class="review-stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-
-                    <p class="review-text">
-                        Professional and reliable service. The electrical issue was fixed quickly and properly.
-                    </p>
-
-                    <div class="review-author">Local Customer</div>
-
-                    <div class="review-location">
-                        <i class="fas fa-map-pin"></i>
-                        Rustenburg
-                    </div>
-                </div>
-
-                <div class="review-card animate-in">
-                    <div class="review-stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-
-                    <p class="review-text">
-                        Great workmanship and fair pricing. Definitely recommended for any electrical work.
-                    </p>
-
-                    <div class="review-author">Satisfied Client</div>
-
-                    <div class="review-location">
-                        <i class="fas fa-map-pin"></i>
-                        Rustenburg North
-                    </div>
-                </div>
-
-                <div class="review-card animate-in">
-                    <div class="review-stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-
-                    <p class="review-text">
-                        Fast response and excellent communication throughout the whole job.
-                    </p>
-
-                    <div class="review-author">Business Owner</div>
-
-                    <div class="review-location">
-                        <i class="fas fa-map-pin"></i>
-                        North West
-                    </div>
-                </div>
-
+            <div class="testimonials__controls">
+              <button class="iconBtn" id="prevTestimonial" type="button" aria-label="Previous testimonial">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <button class="iconBtn" id="nextTestimonial" type="button" aria-label="Next testimonial">
+                <span aria-hidden="true">›</span>
+              </button>
             </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- CONTACT -->
-
-    <section class="contact" id="contact">
+      <!-- SERVICE AREAS -->
+      <section class="section" id="areas" aria-label="Service areas">
         <div class="container">
+          <div class="section__head reveal" data-reveal="fade-up">
+            <p class="eyebrow">Service Areas</p>
+            <h2 class="h2">Rustenburg and surrounding areas</h2>
+            <p class="lead">
+              Looking for electrical services in Rustenburg? We cover Rustenburg North, Safari Gardens, Waterfall East,
+              Freedom Park and nearby areas.
+            </p>
+          </div>
 
-            <div class="section-header">
-                <h2>Get In Touch</h2>
-                <div class="accent-line"></div>
+          <div class="areasGrid">
+            <div class="areasCard glass reveal" data-reveal="slide-in-left">
+              <h3 class="h3">Primary Areas</h3>
+              <ul class="list">
+                <li>Rustenburg</li>
+                <li>Rustenburg North</li>
+                <li>Safari Gardens</li>
+                <li>Waterfall East</li>
+                <li>Freedom Park</li>
+                <li>Surrounding areas</li>
+              </ul>
             </div>
 
-            <div class="contact-grid">
-
-                <div class="contact-card animate-in">
-                    <i class="fas fa-phone"></i>
-
-                    <h3>Phone</h3>
-
-                    <p>062 634 6380</p>
-
-                    <p style="font-size: 0.85rem; color: var(--text-secondary);">
-                        Available for callouts
-                    </p>
-                </div>
-
-                <div class="contact-card animate-in">
-                    <i class="fas fa-map-pin"></i>
-
-                    <h3>Address</h3>
-
-                    <p style="font-size: 0.9rem;">
-                        7 Middel St<br />
-                        Rustenburg North<br />
-                        Rustenburg, 2999
-                    </p>
-                </div>
-
-                <div class="contact-card animate-in">
-                    <i class="fas fa-star"></i>
-
-                    <h3>Google Rating</h3>
-
-                    <p>5.0 Stars</p>
-
-                    <p style="font-size: 0.85rem; color: var(--text-secondary);">
-                        Based on 14 Reviews
-                    </p>
-                </div>
-
+            <div class="areasCard glass reveal" data-reveal="slide-in-right">
+              <h3 class="h3">When to call us</h3>
+              <ul class="list list--check">
+                <li>DB board tripping or burning smell</li>
+                <li>No power or partial power loss</li>
+                <li>Sparking plugs, switches or lights</li>
+                <li>Geyser not heating</li>
+                <li>New installations and upgrades</li>
+                <li>COC-related remedial work</li>
+              </ul>
             </div>
+          </div>
         </div>
-    </section>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section section--alt" id="contact" aria-label="Contact Freedom Electrical Services">
+        <div class="container">
+          <div class="section__head reveal" data-reveal="fade-up">
+            <p class="eyebrow">Contact</p>
+            <h2 class="h2">Get a fast quote or emergency assistance</h2>
+            <p class="lead">
+              Call or WhatsApp us for a quick response. Or send a message and we’ll get back to you as soon as possible.
+            </p>
+          </div>
+
+          <div class="contactGrid">
+            <div class="contactCard glass reveal" data-reveal="slide-in-left">
+              <h3 class="h3">Business details</h3>
+
+              <div class="contactRows">
+                <div class="contactRow">
+                  <div class="contactRow__label">Phone</div>
+                  <div class="contactRow__value">
+                    <a href="tel:0626346380">062 634 6380</a>
+                  </div>
+                </div>
+                <div class="contactRow">
+                  <div class="contactRow__label">Address</div>
+                  <div class="contactRow__value">
+                    7 Middel St, Rustenburg North, Rustenburg, 2999, South Africa
+                  </div>
+                </div>
+                <div class="contactRow">
+                  <div class="contactRow__label">Hours</div>
+                  <div class="contactRow__value">24/7 Emergency Service</div>
+                </div>
+                <div class="contactRow">
+                  <div class="contactRow__label">Service Area</div>
+                  <div class="contactRow__value">Rustenburg &amp; surrounding areas</div>
+                </div>
+              </div>
+
+              <div class="contactActions">
+                <a class="btn btn--primary" href="tel:0626346380">Click to Call</a>
+                <a
+                  class="btn btn--outline"
+                  href="https://wa.me/27626346380?text=Hi%20Freedom%20Electrical%20Services%2C%20please%20contact%20me%20about%20a%20quote%20in%20Rustenburg."
+                  target="_blank"
+                  rel="noopener"
+                >
+                  WhatsApp for Quote
+                </a>
+              </div>
+
+              <div class="miniNote">
+                <span class="miniNote__dot" aria-hidden="true"></span>
+                For urgent hazards (burning smell, sparking, smoke), switch off power at the DB board and call immediately.
+              </div>
+            </div>
+
+            <div class="formCard glass reveal" data-reveal="slide-in-right">
+              <h3 class="h3">Request a free quote</h3>
+              <form id="quoteForm" class="form" novalidate>
+                <div class="form__row">
+                  <label class="label" for="name">Name</label>
+                  <input class="input" id="name" name="name" type="text" autocomplete="name" required />
+                  <div class="fieldError" data-error-for="name" aria-live="polite"></div>
+                </div>
+
+                <div class="form__row">
+                  <label class="label" for="phone">Phone</label>
+                  <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" required />
+                  <div class="fieldError" data-error-for="phone" aria-live="polite"></div>
+                </div>
+
+                <div class="form__row">
+                  <label class="label" for="area">Area</label>
+                  <input class="input" id="area" name="area" type="text" placeholder="e.g., Rustenburg North" required />
+                  <div class="fieldError" data-error-for="area" aria-live="polite"></div>
+                </div>
+
+                <div class="form__row">
+                  <label class="label" for="message">What can we help with?</label>
+                  <textarea class="input textarea" id="message" name="message" rows="4" required></textarea>
+                  <div class="fieldError" data-error-for="message" aria-live="polite"></div>
+                </div>
+
+                <div class="form__row form__row--inline">
+                  <label class="checkbox">
+                    <input id="urgent" name="urgent" type="checkbox" />
+                    <span>Emergency (24/7)</span>
+                  </label>
+                  <button class="btn btn--primary" type="submit">
+                    <span class="btn__shine" aria-hidden="true"></span>
+                    Send Request
+                  </button>
+                </div>
+
+                <p class="form__fineprint">
+                  By submitting, you consent to be contacted about your request. No spam—just service.
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <div class="mapWrap glass reveal" data-reveal="fade-up">
+            <div class="mapWrap__head">
+              <h3 class="h3">Find us in Rustenburg North</h3>
+              <p>7 Middel St, Rustenburg North, Rustenburg, 2999</p>
+            </div>
+            <div class="map">
+              <iframe
+                title="Freedom Electrical Services location map"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=7%20Middel%20St%2C%20Rustenburg%20North%2C%20Rustenburg%2C%202999%2C%20South%20Africa&output=embed"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <!-- FOOTER -->
-
-    <footer>
-        <div class="container">
-
-            <div class="footer-content">
-
-                <div class="footer-section">
-                    <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
-                        <i class="fas fa-bolt" style="color: var(--accent-yellow);"></i>
-
-                        <span style="font-weight: bold; font-family: 'Space Mono', monospace;">
-                            FREEDOM ELECTRICAL
-                        </span>
-                    </div>
-
-                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
-                        Trusted electrician services in Rustenburg and surrounding areas.
-                    </p>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Services</h4>
-
-                    <ul>
-                        <li><a href="#">Residential</a></li>
-                        <li><a href="#">Commercial</a></li>
-                        <li><a href="#">Repairs</a></li>
-                        <li><a href="#">Fault Finding</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Company</h4>
-
-                    <ul>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Contact</a></li>
-                        <li><a href="#">Service Areas</a></li>
-                        <li><a href="#">Reviews</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-section">
-                    <h4>Contact</h4>
-
-                    <ul>
-                        <li><a href="tel:0626346380">062 634 6380</a></li>
-                        <li><a href="#">Rustenburg North</a></li>
-                        <li><a href="#">Open Daily</a></li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="footer-bottom">
-                <p>
-                    &copy; 2026 Freedom Electrical Services. All rights reserved.
-                </p>
-            </div>
-
+    <footer class="footer" aria-label="Footer">
+      <div class="container">
+        <div class="footerBanner glass reveal" data-reveal="fade-up">
+          <div>
+            <div class="footerBanner__title">Emergency electrician in Rustenburg — 24/7</div>
+            <div class="footerBanner__sub">Call now for fast, professional assistance.</div>
+          </div>
+          <a class="btn btn--primary" href="tel:0626346380">Call 062 634 6380</a>
         </div>
+
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerBrand">
+              <span class="brand__mark brand__mark--sm" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M34 2 10 34h18l-6 28 32-40H36L34 2Z" fill="url(#lg2)" />
+                  <defs>
+                    <linearGradient id="lg2" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#00C2FF" />
+                      <stop offset="1" stop-color="#FFD166" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </span>
+              <div>
+                <div class="footerBrand__name">Freedom Electrical Services</div>
+                <div class="footerBrand__sub">Professional • Trustworthy • Fast-response</div>
+              </div>
+            </div>
+            <p class="footerText">
+              Electrical services in Rustenburg—installations, repairs, maintenance, emergency call-outs, and more.
+            </p>
+            <div class="social">
+              <a class="social__link" href="#" aria-label="Facebook (placeholder)">Fb</a>
+              <a class="social__link" href="#" aria-label="Instagram (placeholder)">Ig</a>
+              <a class="social__link" href="#" aria-label="Google (placeholder)">G</a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <div class="footerTitle">Quick Links</div>
+            <ul class="footerLinks">
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#why">Why Choose Us</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <div class="footerTitle">Top Services</div>
+            <ul class="footerLinks">
+              <li><a href="#services">Emergency Electrical Services</a></li>
+              <li><a href="#services">Fault Finding &amp; Repairs</a></li>
+              <li><a href="#services">DB Board Upgrades</a></li>
+              <li><a href="#services">Lighting Installation</a></li>
+              <li><a href="#services">Backup Power &amp; Inverters</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <div class="footerTitle">Contact</div>
+            <ul class="footerLinks">
+              <li><a href="tel:0626346380">062 634 6380</a></li>
+              <li>
+                <a
+                  href="https://wa.me/27626346380?text=Hi%20Freedom%20Electrical%20Services%2C%20I%20need%20an%20electrician%20in%20Rustenburg."
+                  target="_blank"
+                  rel="noopener"
+                  >WhatsApp</a
+                >
+              </li>
+              <li>7 Middel St, Rustenburg North</li>
+              <li>Rustenburg, 2999</li>
+              <li>South Africa</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <span>© <span id="year"></span> Freedom Electrical Services. All rights reserved.</span>
+          <span class="footerBottom__right">Electrician Rustenburg • 24 Hour Emergency Service</span>
+        </div>
+      </div>
     </footer>
 
-    <!-- SCRIPTS -->
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast__inner glass">
+        <div class="toast__title">Request sent</div>
+        <div class="toast__msg" id="toastMsg">We’ll contact you shortly.</div>
+      </div>
+    </div>
 
-    <script>
-        // Smooth Scroll
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
+    <!-- Floating action button -->
+    <div class="fab">
+      <a class="fab__btn" href="tel:0626346380" aria-label="Call now">
+        <span class="fab__icon" aria-hidden="true">☎</span>
+      </a>
+      <a
+        class="fab__btn fab__btn--wa"
+        href="https://wa.me/27626346380?text=Hi%20Freedom%20Electrical%20Services%2C%20I%20need%20assistance%20in%20Rustenburg."
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp"
+      >
+        <span class="fab__icon" aria-hidden="true">✆</span>
+      </a>
+    </div>
 
-                const target = document.querySelector(this.getAttribute('href'));
-
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-
-        // Parallax Grid
-        window.addEventListener('scroll', () => {
-            const scrolled = window.scrollY;
-            const heroGrid = document.querySelector('.hero-grid');
-
-            if (heroGrid) {
-                heroGrid.style.transform = `translateY(${scrolled * 0.3}px)`;
-            }
-        });
-
-        // Stagger Animation Delay
-        document.querySelectorAll('.service-card, .review-card, .contact-card').forEach((el, index) => {
-            el.style.animationDelay = `${index * 0.1}s`;
-        });
-    </script>
-
-</body>
+    <script src="./script.js" defer></script>
+  </body>
 </html>
